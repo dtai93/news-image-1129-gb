@@ -1,2 +1,4 @@
 out/
 node_modules/
+build/raw.png
+build/at300.png
