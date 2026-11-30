@@ -1,0 +1,26 @@
+.lead-card{min-width:0;position:relative;padding:0 7px;border-left:1px solid #d5ccbd}
+.lead-card:first-child{border-left:0;padding-left:0}
+.lead-art{height:102px;position:relative;background:#e8dfce;border-radius:2px;overflow:hidden}
+.lead-art svg,.mini-art svg{width:100%;height:100%;display:block}
+.place-line{display:flex;align-items:center;gap:5px;height:17px;margin-top:3px}
+.place{font-size:9px;font-weight:900;letter-spacing:.7px;text-transform:uppercase}
+.field{font-size:8px;font-weight:800;letter-spacing:.5px;color:#fff;background:#35566a;padding:3px 5px}
+.badge{margin-left:auto;background:#a52e26;color:white;font-size:8px;font-weight:900;padding:3px 5px;letter-spacing:.3px}
+.lead-card h2{font:bold 17px/1.03 Georgia,"Times New Roman",serif;margin:3px 0 3px;color:#142a3a}
+.dek{font-size:10.5px;line-height:1.08;margin:0;color:#334955}
+.status{display:inline-block;font-size:8px;font-weight:900;letter-spacing:.5px;color:#fff;padding:3px 5px;background:#486b56;margin-top:4px}
+.status.CLAIM{background:#a52e26}.status.OFFICIAL{background:#35566a}.status.RESULT{background:#9b6b18}
+.why{font-size:9px;line-height:1.12;border-top:1px solid #c9c0b1;margin-top:4px;padding-top:3px;color:#8e3028}
+.why b{letter-spacing:.6px}
+.main-grid{height:100%;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);gap:7px 10px}
+.main-card{min-width:0;position:relative;border-left:1px solid #d4cbbb;padding-left:7px;overflow:hidden}
+.main-card:nth-child(5n+1){border-left:0;padding-left:0}
+.mini-art{height:26px;background:#e8dfce;position:relative;overflow:hidden}
+.mini-meta{height:13px;display:flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden}
+.mini-meta .place{font-size:8px}
+.mini-meta .field{font-size:7px;padding:2px 3px}
+.mini-meta .badge{font-size:7px;padding:2px 3px}
+.main-card h3{font:bold 14px/1 Georgia,"Times New Roman",serif;margin:1px 0;color:#142a3a}
+.main-card .dek{font-size:10.5px;line-height:1.02;max-height:22px;overflow:hidden}
+.main-card .status{position:absolute;left:7px;bottom:0;font-size:7px;line-height:1;margin:0;padding:2px 4px}
+.main-card:nth-child(5n+1) .status{left:0}
