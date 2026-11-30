@@ -4,7 +4,7 @@ const countBy=Object.fromEntries(Object.keys(regions).map(r=>[r,stories.filter(s
 document.querySelector("#masthead").innerHTML=`
 <div class="kicker">THE WORLD IN ONE DAY</div><div class="story-count">40 STORIES · 7 REGIONS</div>
 <h1 class="date">Sunday 29 November 2026</h1>
-<p class="tagline">Spain's right wins · Myanmar strikes kill dozens · Bukele warns Haiti's gangs</p>
+<p class="tagline">Spain's right wins · Witnesses report Myanmar toll near 50 · Bukele warns Haiti's gangs</p>
 <div class="chips">${Object.entries(countBy).filter(([,n])=>n).map(([r,n])=>`<span class="chip" style="background:${regions[r]}">${r.toUpperCase()} ${n}</span>`).join("")}</div>
 <div class="timeline-label">THE DAY IN UTC</div><div class="timeline">${timeline.map(([t,l])=>`<div class="time-item"><b>${t}</b>${l}</div>`).join("")}</div>`;
 const why={1:"A hung parliament may depend on Vox; the vote resets Spain's governing balance.",2:"The toll is witness-reported; attacks struck a market and a wedding gathering.",3:"The threat concerns four missing technicians and Haiti's armed gangs."};

@@ -1,7 +1,7 @@
 const regions={Europe:"#315d72",Americas:"#a64c38",Asia:"#b17b25","Middle East":"#78557c",Africa:"#527754",Oceania:"#397c78",World:"#596b7b"};
 const stories=[
 [1,"lead","RESULT","Europe","Election","Madrid",40.42,-3.70,"Spain's right wins a majority","The PP topped Sunday's vote; Vox support is needed to govern.","France 24","Ballot box, party flags, voters"],
-[2,"lead","REPORTED","Asia","Conflict","Mrauk-U",20.60,93.19,"Myanmar strikes kill dozens","Witnesses put the weekend airstrike toll at about 50; a market and wedding were hit.","France 24","Damaged market, wedding canopy, smoke"],
+[2,"lead","REPORTED","Asia","Conflict","Mrauk-U",20.60,93.19,"Witnesses report dozens killed","Witnesses put the weekend airstrike toll at about 50; a market and wedding were hit.","France 24","Damaged market, wedding canopy, smoke"],
 [3,"lead","REPORTED","Americas","Diplomacy","Port-au-Prince",18.59,-72.31,"Bukele warns Haiti's gangs","He demands the return of 4 missing Salvadoran technicians.","Al Jazeera","Four empty hard hats, street, warning"],
 [4,"main","REPORTED","Asia","Clashes","Zajira",23.45,90.13,"Two killed in Bangladesh clashes","At least 2 died near Padma Bridge as hundreds of crude bombs detonated.","AA","Bridge, roadside restaurant, motorcycles"],
 [5,"main","REPORTED","Asia","Disaster","Karachi",24.86,67.00,"Karachi collapse toll rises to 16","AP reported 16 deaths after a building under construction collapsed.","AP","Concrete frame, rescue helmets, toll board"],

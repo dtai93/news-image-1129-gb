@@ -7,3 +7,6 @@ Next: Phase 2 render the newspaper composition from the data; Phase 3 polish at 
 Phase 2 done: built and rendered a 40-story newspaper front page with illustrated leads, main cards, dated list, map, numbers, and exclusions.
 Visual QA done: fixed clipped status labels and date-check copy; confirmed the 300px preview and 1024x1024 PNG gate.
 Next: Phase 3 review the facts and final presentation, then add README.
+Phase 3 QA: enlarged the masthead and main art, attributed Myanmar's reported toll, and separated duplicate map pins.
+Verified 1024x1024 PNG at 78,460 bytes; two main.ts copy checks matched byte-for-byte.
+Next: commit final polish and push main.

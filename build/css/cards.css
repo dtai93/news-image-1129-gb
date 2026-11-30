@@ -15,10 +15,10 @@
 .main-grid{height:100%;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);gap:7px 10px}
 .main-card{min-width:0;position:relative;border-left:1px solid #d4cbbb;padding-left:7px;overflow:hidden}
 .main-card:nth-child(5n+1){border-left:0;padding-left:0}
-.mini-art{height:26px;background:#e8dfce;position:relative;overflow:hidden}
+.mini-art{height:34px;background:#e8dfce;position:relative;overflow:hidden}
 .mini-meta{height:13px;display:flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden}
-.mini-meta .place{font-size:8px}
-.mini-meta .field{font-size:7px;padding:2px 3px}
+.mini-meta .place{font-size:8.5px}
+.mini-meta .field{font-size:8px;padding:2px 3px}
 .mini-meta .badge{font-size:7px;padding:2px 3px}
 .main-card h3{font:bold 14px/1 Georgia,"Times New Roman",serif;margin:1px 0;color:#142a3a}
 .main-card .dek{font-size:10.5px;line-height:1.02;max-height:22px;overflow:hidden}

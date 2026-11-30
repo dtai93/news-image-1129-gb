@@ -5,7 +5,7 @@ if(s.n===1)return frame(`
 `,"MAJORITY","SPAIN · RESULT");
 if(s.n===2)return frame(`
 <rect y="70" width="300" height="18" fill="#c8b99e"/><path d="M15 68V39l36-20 36 20v29M103 68V34l31-18 32 18v34M193 68V42l37-21 39 21v26" fill="#d7a45e" stroke="#6b5541" stroke-width="2"/><path d="M23 47h21v21H23m42-21h14v21H65m47-22h18v22h-18m47-22h12v22h-12m33-21h18v21h-18m43-21h20v21h-20" fill="#725746"/><path d="M96 35q22-20 48 0" fill="#a52e26" stroke="#a52e26" stroke-width="4"/><path d="M188 16q17-17 36 0M217 25q20-14 40-2" fill="none" stroke="#63737b" stroke-width="8" opacity=".8"/><path d="M18 72h72M101 72h66M190 72h79" stroke="#f1d59d" stroke-width="3"/><path d="M268 55l18-8-4 17z" fill="#a52e26"/>
-`,"~50 DEAD","MYANMAR · WITNESSES");
+`,"50 SAID","MYANMAR · WITNESSES");
 return frame(`
 <rect y="65" width="300" height="23" fill="#c5b99f"/><path d="M0 64l25-31 27 31m169 0 29-34 34 34" fill="#75858a"/><path d="M28 66v-25l21-12 22 12v25m151 0V41l22-12 21 12v25" fill="#d4b989"/><path d="M36 49h12m-12 8h12m-12 8h12m159-16h12m-12 8h12m-12 8h12" stroke="#6d6150" stroke-width="3"/><path d="M81 86V56l22-14 21 14v30" fill="#d9e3df" stroke="#315d72" stroke-width="2"/><path d="M91 59h23v27H91z" fill="#f6f1e6"/><path d="M19 27h63v23H19z" fill="#f6f1e6" stroke="#a52e26" stroke-width="2"/><text x="50" y="42" text-anchor="middle" fill="#a52e26" font-family="Arial" font-size="8" font-weight="bold">RETURN 4</text><path d="M143 78h17v-8h-17zm25 0h17v-8h-17zm25 0h17v-8h-17zm25 0h17v-8h-17z" fill="#d8ac52"/><path d="M143 69a8 8 0 0 1 17 0m8 0a8 8 0 0 1 17 0m8 0a8 8 0 0 1 17 0m8 0a8 8 0 0 1 17 0" fill="#315d72"/>
 `,"4 MISSING","HAITI · WARNING");

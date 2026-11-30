@@ -5,7 +5,7 @@ body{font-family:"Segoe UI",Arial,sans-serif;color:#142a3a}
 #masthead{height:211px;border-bottom:1px solid #9a8d7a;position:relative}
 .kicker{font-size:11px;font-weight:800;letter-spacing:2px;color:#a52e26}
 .story-count{position:absolute;right:0;top:0;font-size:10.5px;font-weight:700;letter-spacing:.4px}
-.date{font: bold 46px/1 Georgia,"Times New Roman",serif;letter-spacing:-1.6px;margin:9px 0 3px;color:#142a3a}
+.date{font: bold 52px/1 Georgia,"Times New Roman",serif;letter-spacing:-1.6px;margin:9px 0 3px;color:#142a3a}
 .tagline{font:italic 14px/1.2 Georgia,serif;color:#334955;margin:0 0 11px}
 .chips{display:flex;gap:6px;margin-bottom:10px}
 .chip{font-size:10px;line-height:19px;padding:0 9px;border-radius:10px;color:#fff;font-weight:800;letter-spacing:.3px}

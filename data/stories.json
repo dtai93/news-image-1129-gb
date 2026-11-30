@@ -1,7 +1,7 @@
 {
   "date": "Sunday 29 November 2026",
   "asof_utc": "2026-11-30T00:32:30Z",
-  "tagline": "Spain's right wins a majority · Myanmar strikes kill dozens · Bukele warns Haiti's gangs",
+  "tagline": "Spain's right wins · Witnesses report Myanmar toll near 50 · Bukele warns Haiti's gangs",
   "figures": [
     {"value":"~50","label":"Myanmar strike deaths, witnesses say","story":2},
     {"value":"11","label":"coal miners killed in Balochistan","story":7},
@@ -19,7 +19,7 @@
   ],
   "stories": [
     {"n":1,"tier":"lead","status":"RESULT","region":"Europe","field":"Election","place":"Madrid","lat":40.4168,"lon":-3.7038,"headline":"Spain's right wins a majority","dek":"The PP topped Sunday's vote; Vox support is needed to govern.","source":"France 24","scene":"Spanish ballot box, PP and Vox banners, jubilant voters","url":"https://www.france24.com/en/"},
-    {"n":2,"tier":"lead","status":"REPORTED","region":"Asia","field":"Conflict","place":"Mrauk-U","lat":20.60,"lon":93.19,"headline":"Myanmar strikes kill dozens","dek":"Witnesses put the weekend airstrike toll at about 50; a market and wedding were hit.","source":"France 24","scene":"Damaged market stalls, wedding canopy, distant smoke","url":"https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding"},
+    {"n":2,"tier":"lead","status":"REPORTED","region":"Asia","field":"Conflict","place":"Mrauk-U","lat":20.60,"lon":93.19,"headline":"Witnesses report dozens killed","dek":"Witnesses put the weekend airstrike toll at about 50; a market and wedding were hit.","source":"France 24","scene":"Damaged market stalls, wedding canopy, distant smoke","url":"https://www.france24.com/en/asia-pacific/20261129-more-than-50-people-dead-after-military-air-strikes-in-myanmar-including-market-and-wedding"},
     {"n":3,"tier":"lead","status":"REPORTED","region":"Americas","field":"Diplomacy","place":"Port-au-Prince","lat":18.5944,"lon":-72.3074,"headline":"Bukele warns Haiti's gangs","dek":"He demands the return of 4 missing Salvadoran technicians.","source":"Al Jazeera","scene":"Four empty hard hats, Haitian street, presidential warning in a speech bubble","url":"https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"},
     {"n":4,"tier":"main","status":"REPORTED","region":"Asia","field":"Clashes","place":"Zajira","lat":23.45,"lon":90.13,"headline":"Two killed in Bangladesh clashes","dek":"At least 2 died near Padma Bridge as hundreds of crude bombs detonated.","source":"Wikipedia Current Events; AA","scene":"Padma Bridge, roadside restaurant, scattered motorcycles, tear-gas haze","url":"https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&action=raw"},
     {"n":5,"tier":"main","status":"REPORTED","region":"Asia","field":"Disaster","place":"Karachi","lat":24.8607,"lon":67.0011,"headline":"Karachi collapse toll rises to 16","dek":"AP reported the death toll at 16 after a building under construction collapsed.","source":"AP; Wikipedia Current Events","scene":"Concrete building frame, rescue helmets, numbered casualty board","url":"https://en.wikipedia.org/w/index.php?title=Portal:Current_events/2026_November_29&action=raw"},

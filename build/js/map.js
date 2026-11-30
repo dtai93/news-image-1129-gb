@@ -14,7 +14,11 @@ for(let lat=-40;lat<=60;lat+=20){const y=5+(74-lat)*.91;out+=`<path d="M6 ${y}H3
 for(const pts of shapes)out+=`<polygon points="${pts.map(([x,y])=>xy(x,y)).join(" ")}" fill="#c6d3ca" stroke="#536b71" stroke-width="1"/>`;
 for(const s of stories){
  const x=6+(s.lon+180)*.965,y=5+(74-s.lat)*.91,c=regions[s.region]||"#596b7b";
- out+=`<circle cx="${x}" cy="${y}" r="5.1" fill="${c}" stroke="#fff" stroke-width="1"/><text x="${x}" y="${y+1.7}" text-anchor="middle" fill="#fff" font-family="Arial" font-size="4.6" font-weight="700">${s.n}</text>`;
+ const same=stories.filter(t=>t.lat===s.lat&&t.lon===s.lon);
+ const index=same.findIndex(t=>t.n===s.n),angle=2*Math.PI*index/same.length;
+ const radius=same.length>1?7:0,px=x+Math.cos(angle)*radius,py=y+Math.sin(angle)*radius;
+ if(radius)out+=`<path d="M${x} ${y}L${px} ${py}" stroke="#536b71" stroke-width=".8"/>`;
+ out+=`<circle cx="${px}" cy="${py}" r="5.2" fill="${c}" stroke="#fff" stroke-width="1"/><text x="${px}" y="${py+1.8}" text-anchor="middle" fill="#fff" font-family="Arial" font-size="5.2" font-weight="700">${s.n}</text>`;
 }
 out+=`</svg>`;
 return out;
